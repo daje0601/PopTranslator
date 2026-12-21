@@ -1,0 +1,95 @@
+{
+  "os": "macOS 26.6.2",
+  "arch": "Arm64",
+  "ollama": "http://127.0.0.1:11434",
+  "phases": [
+    {
+      "name": "idle:gemma4:e2b",
+      "start": 1797578542349,
+      "end": 1797578572351
+    },
+    {
+      "name": "cold:gemma4:e2b",
+      "start": 1797578572351,
+      "end": 1797578578218
+    },
+    {
+      "name": "warm:gemma4:e2b",
+      "start": 1797578578229,
+      "end": 1797578585131
+    },
+    {
+      "name": "sustain:gemma4:e2b",
+      "start": 1797578585131,
+      "end": 1797578645141
+    },
+    {
+      "name": "idle:translategemma:4b",
+      "start": 1797578645657,
+      "end": 1797578675659
+    },
+    {
+      "name": "cold:translategemma:4b",
+      "start": 1797578675659,
+      "end": 1797578679694
+    },
+    {
+      "name": "warm:translategemma:4b",
+      "start": 1797578679695,
+      "end": 1797578691229
+    },
+    {
+      "name": "sustain:translategemma:4b",
+      "start": 1797578691229,
+      "end": 1797578751595
+    }
+  ],
+  "results": {
+    "gemma4:e2b": {
+      "cold_total_s": 5.8652203,
+      "cold_load_s": 5.325942334,
+      "memory_bytes": 7391814658,
+      "memory_gpu_bytes": 7391814658,
+      "warm_count": 18,
+      "warm_total_median_s": 0.3822718,
+      "warm_total_max_s": 0.5627029,
+      "warm_first_token_median_s": 0.07901685,
+      "warm_en_ko_median_s": 0.4297389,
+      "warm_ko_en_median_s": 0.308993,
+      "tokens_per_second_mean": 63.43697057189291,
+      "sustain_seconds": 60,
+      "sustain_translations": 196,
+      "outputs": [
+        "스탠드업 끝나고 다시 논의합시다. 법무팀 동의 없이는 전에 바다를 끓이고 싶지 않으니까.",
+        "지연 시간을 줄이기 위해, 서비스는 임베딩을 Redis에 캐싱하고 캐시가 만료되면 다시 계산합니다.",
+        "비가 장대하게 오니 오늘 저녁에 그냥 배달시켜 먹자.",
+        "This quarter, we're going to focus on reducing churn from existing users rather than launching new features.",
+        "Can we talk for a bit after the meeting? It's nothing urgent.",
+        "This function returns an empty array instead of throwing an exception if the input is empty."
+      ]
+    },
+    "translategemma:4b": {
+      "cold_total_s": 4.0351473,
+      "cold_load_s": 2.879055458,
+      "memory_bytes": 1186662972,
+      "memory_gpu_bytes": 1186662972,
+      "warm_count": 18,
+      "warm_total_median_s": 0.6060132,
+      "warm_total_max_s": 0.9195378,
+      "warm_first_token_median_s": 0.19123564999999998,
+      "warm_en_ko_median_s": 0.7239534,
+      "warm_ko_en_median_s": 0.5935987,
+      "tokens_per_second_mean": 52.02608916777216,
+      "sustain_seconds": 60,
+      "sustain_translations": 103,
+      "outputs": [
+        "우리는 스탠드업 후 이 문제에 다시 논의해야 합니다. 법부의 승인을 먼저 얻은 후에, 불필요한 논쟁을 피하고 싶습니다.",
+        "지연 시간을 줄이기 위해, 서비스는 임베딩을 Redis에 캐시하고, 캐시가 없을 경우 다시 계산합니다.",
+        "비가 엄청 많이 오니, 오늘 저녁은 배달 음식을 시키는 것이 좋겠습니다.",
+        "This quarter, we have decided to prioritize reducing customer churn rather than launching new features.",
+        "Could I have a few minutes to chat after the meeting? It's not urgent.",
+        "This function does not throw an exception if the input value is empty; instead, it returns an empty array."
+      ]
+    }
+  }
+}

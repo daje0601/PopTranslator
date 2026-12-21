@@ -1,0 +1,80 @@
+<Window x:Class="PopTranslator.TranslatorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="PopTranslator" Width="560" Height="380" MinWidth="520" MinHeight="300"
+        WindowStyle="ToolWindow" Topmost="True" ShowInTaskbar="False"
+        WindowStartupLocation="Manual" UseLayoutRounding="True">
+    <Window.Resources>
+        <BooleanToVisibilityConverter x:Key="BoolVis" />
+    </Window.Resources>
+
+    <Grid Margin="12,8,12,10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- Languages, swap, engine, pin -->
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+            <ComboBox Grid.Column="0" Width="118" MinWidth="0" ToolTip="원문 언어"
+                      ItemsSource="{Binding LanguageChoices}" DisplayMemberPath="Title" SelectedValuePath="Code"
+                      SelectedValue="{Binding Source, Mode=TwoWay}" />
+            <Button Grid.Column="1" Margin="4,0" Padding="9,6" MinWidth="0" ToolTip="언어 바꾸기"
+                    FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Content="&#xE8AB;" Click="Swap_Click" />
+            <ComboBox Grid.Column="2" Width="118" MinWidth="0" ToolTip="번역할 언어"
+                      ItemsSource="{Binding LanguageChoices}" DisplayMemberPath="Title" SelectedValuePath="Code"
+                      SelectedValue="{Binding Target, Mode=TwoWay}" />
+            <ComboBox Grid.Column="4" Width="168" MinWidth="0" Margin="8,0,6,0" ToolTip="번역 엔진 (Ollama 모델)"
+                      ItemsSource="{Binding EngineChoices}" DisplayMemberPath="Title" SelectedValuePath="Name"
+                      SelectedValue="{Binding Model, Mode=TwoWay}" />
+            <ToggleButton Grid.Column="5" Padding="9,6" MinWidth="0" ToolTip="고정: 다른 곳을 눌러도 닫히지 않아요"
+                          FontFamily="Segoe Fluent Icons, Segoe MDL2 Assets" Content="&#xE718;"
+                          IsChecked="{Binding Pinned, Mode=TwoWay}" />
+        </Grid>
+
+        <!-- Original text (edit, then Ctrl+Enter) -->
+        <TextBox Grid.Row="1" Margin="0,8,0,0" MinHeight="56" MaxHeight="110"
+                 AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                 ToolTip="원문 (고친 뒤 Ctrl+Enter로 다시 번역)"
+                 Text="{Binding SourceText, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}" />
+
+        <!-- Translation (selectable) -->
+        <TextBox x:Name="ResultBox" Grid.Row="2" Margin="0,8,0,0" FontSize="15"
+                 IsReadOnly="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto"
+                 VerticalContentAlignment="Top" BorderThickness="0" Background="Transparent"
+                 Text="{Binding Translation, Mode=OneWay}" />
+
+        <!-- Error or hint, with a button that fixes it -->
+        <DockPanel Grid.Row="3" Margin="0,6,0,0" Visibility="{Binding HasNote, Converter={StaticResource BoolVis}}">
+            <Button DockPanel.Dock="Right" Margin="8,0,0,0" VerticalAlignment="Center"
+                    Content="{Binding NoteActionTitle}" Click="NoteAction_Click"
+                    Visibility="{Binding HasNoteAction, Converter={StaticResource BoolVis}}" />
+            <TextBlock Text="{Binding Note}" TextWrapping="Wrap" Foreground="#D97706" VerticalAlignment="Center" />
+        </DockPanel>
+
+        <!-- Tone, status, actions -->
+        <DockPanel Grid.Row="4" Margin="0,8,0,0">
+            <StackPanel DockPanel.Dock="Left" Orientation="Horizontal" VerticalAlignment="Center"
+                        ToolTip="말투: 자동은 원문 말투를 그대로 따라가요">
+                <RadioButton x:Name="ToneAuto" GroupName="Tone" Content="자동" Tag="auto" MinWidth="0" Checked="Tone_Checked" />
+                <RadioButton x:Name="ToneFormal" GroupName="Tone" Content="격식" Tag="formal" MinWidth="0" Margin="10,0,0,0" Checked="Tone_Checked" />
+                <RadioButton x:Name="ToneInformal" GroupName="Tone" Content="반말" Tag="informal" MinWidth="0" Margin="10,0,0,0" Checked="Tone_Checked" />
+            </StackPanel>
+            <Button DockPanel.Dock="Right" Margin="6,0,0,0" Content="번역문 복사" ToolTip="Ctrl+Shift+C" Click="Copy_Click" />
+            <Button DockPanel.Dock="Right" Margin="6,0,0,0" Content="다시 번역" ToolTip="Ctrl+Enter" Click="Retranslate_Click" />
+            <TextBlock Margin="12,0,0,0" VerticalAlignment="Center" FontSize="12" Opacity="0.7"
+                       TextTrimming="CharacterEllipsis" Text="{Binding Status}" />
+        </DockPanel>
+    </Grid>
+</Window>

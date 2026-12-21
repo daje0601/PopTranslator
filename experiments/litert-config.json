@@ -1,0 +1,5 @@
+{
+  "models": {
+    "gemma4-e2b": { "backend": "gpu", "temperature": 0 }
+  }
+}

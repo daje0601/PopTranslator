@@ -1,0 +1,6 @@
+en	ko	We should circle back on this after the stand-up; I don't want to boil the ocean before we have buy-in from legal.
+en	ko	To reduce latency, the service caches embeddings in Redis and falls back to recomputing them when the cache misses.
+en	ko	It's raining cats and dogs, so let's just order in tonight.
+ko	en	이번 분기에는 신규 기능 출시보다 기존 사용자의 이탈을 줄이는 데 집중하기로 했습니다.
+ko	en	회의 끝나고 잠깐 얘기 좀 할 수 있을까요? 급한 건 아니에요.
+ko	en	이 함수는 입력값이 비어 있으면 예외를 던지지 않고 빈 배열을 반환합니다.

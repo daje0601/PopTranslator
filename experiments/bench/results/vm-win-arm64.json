@@ -1,0 +1,3698 @@
+{
+  "os": "Microsoft Windows 10.0.26300",
+  "arch": "Arm64",
+  "cpu_count": 6,
+  "ollama": "http://127.0.0.1:11434",
+  "phases": [
+    {
+      "name": "idle:gemma4:e2b",
+      "start": 1797586702929,
+      "end": 1797586732942
+    },
+    {
+      "name": "cold:gemma4:e2b",
+      "start": 1797586732942,
+      "end": 1797586755085
+    },
+    {
+      "name": "warm:gemma4:e2b",
+      "start": 1797586755088,
+      "end": 1797586801274
+    },
+    {
+      "name": "sustain:gemma4:e2b",
+      "start": 1797586801274,
+      "end": 1797586862037
+    },
+    {
+      "name": "idle:translategemma:4b",
+      "start": 1797586862557,
+      "end": 1797586892560
+    },
+    {
+      "name": "cold:translategemma:4b",
+      "start": 1797586892560,
+      "end": 1797586907721
+    },
+    {
+      "name": "warm:translategemma:4b",
+      "start": 1797586907722,
+      "end": 1797586992384
+    },
+    {
+      "name": "sustain:translategemma:4b",
+      "start": 1797586992384,
+      "end": 1797587057337
+    }
+  ],
+  "results": {
+    "gemma4:e2b": {
+      "cold_total_s": 22.1411257,
+      "cold_load_s": 14.3882875,
+      "memory_bytes": 400524573,
+      "memory_gpu_bytes": 0,
+      "warm_count": 18,
+      "warm_total_median_s": 2.36996705,
+      "warm_total_max_s": 3.6355794,
+      "warm_first_token_median_s": 1.0103846,
+      "warm_en_ko_median_s": 3.073838,
+      "warm_ko_en_median_s": 2.3694532,
+      "tokens_per_second_mean": 13.360125512303863,
+      "sustain_seconds": 60,
+      "sustain_translations": 25,
+      "outputs": [
+        "스탠드업 끝나고 다시 얘기합시다. 법무팀에서 동의를 얻기 전에 너무 일을 벌이지는 싶지 않아요.",
+        "지연 시간을 줄이기 위해, 서비스는 임베딩을 Redis에 캐싱하고 캐시가 만료되면 다시 계산합니다.",
+        "비가 장대하게 오니, 오늘 저녁은 그냥 배달시켜 먹자.",
+        "This quarter, we've decided to focus on reducing existing user churn rather than launching new features.",
+        "Can we chat for a bit after the meeting? It's nothing urgent.",
+        "This function won't throw an error if the input is empty; it will just return an empty array."
+      ]
+    },
+    "translategemma:4b": {
+      "cold_total_s": 15.1610186,
+      "cold_load_s": 7.4110969,
+      "memory_bytes": 2888250162,
+      "memory_gpu_bytes": 0,
+      "warm_count": 18,
+      "warm_total_median_s": 5.65241675,
+      "warm_total_max_s": 6.4477905,
+      "warm_first_token_median_s": 4.425813700000001,
+      "warm_en_ko_median_s": 2.7999662,
+      "warm_ko_en_median_s": 5.6998605,
+      "tokens_per_second_mean": 15.649164263823605,
+      "sustain_seconds": 60,
+      "sustain_translations": 17,
+      "outputs": [
+        "우리는 스탠드업 후 이 문제에 다시 논의해야 합니다. 법부의 승인을 먼저 얻은 후에, 불필요한 논쟁을 피하고 싶습니다.",
+        "지연 시간을 줄이기 위해, 서비스는 임베딩을 Redis에 캐시하고, 캐시가 없을 경우 다시 계산합니다.",
+        "비가 엄청 많이 오니, 오늘 저녁은 배달시켜 먹기로 해요.",
+        "This quarter, the company has decided to prioritize reducing customer churn rather than launching new features.",
+        "Could I have a few minutes to chat after the meeting? It's not urgent.",
+        "This function does not throw an exception if the input value is empty; instead, it returns an empty array."
+      ]
+    }
+  },
+  "resources": [
+    {
+      "name": "idle:gemma4:e2b",
+      "seconds": 30.013,
+      "cpu_percent_mean": 13.828052924615656,
+      "cpu_percent_max": 47.704081632653065,
+      "ollama_cpu_percent_mean": 0.00864446319283284,
+      "ram_used_mean_bytes": 3778605875,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 52912128,
+      "ollama_private_max_bytes": 75407360
+    },
+    {
+      "name": "cold:gemma4:e2b",
+      "seconds": 22.143,
+      "cpu_percent_mean": 59.86783094468713,
+      "cpu_percent_max": 94.87179487179488,
+      "ollama_cpu_percent_mean": 19.831309455343977,
+      "ram_used_mean_bytes": 7680225838,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 5002547200,
+      "ollama_private_max_bytes": 5518577664
+    },
+    {
+      "name": "warm:gemma4:e2b",
+      "seconds": 46.186,
+      "cpu_percent_mean": 54.53958922046485,
+      "cpu_percent_max": 85.85858585858585,
+      "ollama_cpu_percent_mean": 49.74152958704649,
+      "ram_used_mean_bytes": 8625592911,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 5015359488,
+      "ollama_private_max_bytes": 5531262976
+    },
+    {
+      "name": "sustain:gemma4:e2b",
+      "seconds": 60.763,
+      "cpu_percent_mean": 51.01975213907768,
+      "cpu_percent_max": 59.007832898172325,
+      "ollama_cpu_percent_mean": 50.07449632149399,
+      "ram_used_mean_bytes": 8529138619,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 5015638016,
+      "ollama_private_max_bytes": 5531398144
+    },
+    {
+      "name": "idle:translategemma:4b",
+      "seconds": 30.003,
+      "cpu_percent_mean": 3.1499495414235756,
+      "cpu_percent_max": 17.875647668393782,
+      "ollama_cpu_percent_mean": 0,
+      "ram_used_mean_bytes": 3551965890,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 53612544,
+      "ollama_private_max_bytes": 75575296
+    },
+    {
+      "name": "cold:translategemma:4b",
+      "seconds": 15.161,
+      "cpu_percent_mean": 48.281725087984846,
+      "cpu_percent_max": 95.8974358974359,
+      "ollama_cpu_percent_mean": 28.367886723407743,
+      "ram_used_mean_bytes": 6459207133,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 3717734400,
+      "ollama_private_max_bytes": 4179050496
+    },
+    {
+      "name": "warm:translategemma:4b",
+      "seconds": 84.662,
+      "cpu_percent_mean": 74.62346738525392,
+      "cpu_percent_max": 100,
+      "ollama_cpu_percent_mean": 48.69221862559175,
+      "ram_used_mean_bytes": 7650769968,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 3838124032,
+      "ollama_private_max_bytes": 4299599872
+    },
+    {
+      "name": "sustain:translategemma:4b",
+      "seconds": 64.953,
+      "cpu_percent_mean": 69.86516519783757,
+      "cpu_percent_max": 96.15384615384616,
+      "ollama_cpu_percent_mean": 49.26492090649505,
+      "ram_used_mean_bytes": 7640567488,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_max_bytes": 3838259200,
+      "ollama_private_max_bytes": 4299673600
+    }
+  ],
+  "samples": [
+    {
+      "ms": 1797586703333,
+      "cpu_percent": 47.58269720101781,
+      "ram_used_bytes": 5162688512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52912128,
+      "ollama_private_bytes": 75407360,
+      "ollama_cpu_percent": 0.25933389578498517,
+      "app_working_set_bytes": 243761152
+    },
+    {
+      "ms": 1797586704345,
+      "cpu_percent": 47.704081632653065,
+      "ram_used_bytes": 3676516352,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243761152
+    },
+    {
+      "ms": 1797586705358,
+      "cpu_percent": 19.743589743589745,
+      "ram_used_bytes": 3684474880,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243720192
+    },
+    {
+      "ms": 1797586706378,
+      "cpu_percent": 11.22715404699739,
+      "ram_used_bytes": 3689209856,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243568640
+    },
+    {
+      "ms": 1797586707393,
+      "cpu_percent": 16.836734693877553,
+      "ram_used_bytes": 3672870912,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243568640
+    },
+    {
+      "ms": 1797586708407,
+      "cpu_percent": 11.082474226804123,
+      "ram_used_bytes": 3684745216,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243568640
+    },
+    {
+      "ms": 1797586709429,
+      "cpu_percent": 9.595959595959595,
+      "ram_used_bytes": 3695898624,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243568640
+    },
+    {
+      "ms": 1797586710440,
+      "cpu_percent": 7.8125,
+      "ram_used_bytes": 3702992896,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243568640
+    },
+    {
+      "ms": 1797586711452,
+      "cpu_percent": 10.997442455242966,
+      "ram_used_bytes": 3722153984,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586712467,
+      "cpu_percent": 10.56701030927835,
+      "ram_used_bytes": 3733434368,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586713481,
+      "cpu_percent": 7.197943444730077,
+      "ram_used_bytes": 3733352448,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586714497,
+      "cpu_percent": 11.195928753180661,
+      "ram_used_bytes": 3745792000,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586715505,
+      "cpu_percent": 10.485933503836318,
+      "ram_used_bytes": 3763748864,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586716530,
+      "cpu_percent": 11.948051948051948,
+      "ram_used_bytes": 3773394944,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586717541,
+      "cpu_percent": 10.65989847715736,
+      "ram_used_bytes": 3776622592,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586718548,
+      "cpu_percent": 7.989690721649485,
+      "ram_used_bytes": 3780231168,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586719578,
+      "cpu_percent": 15.681233933161954,
+      "ram_used_bytes": 3745046528,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586720599,
+      "cpu_percent": 13.350125944584383,
+      "ram_used_bytes": 3743240192,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243564544
+    },
+    {
+      "ms": 1797586721609,
+      "cpu_percent": 11.508951406649617,
+      "ram_used_bytes": 3752669184,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243499008
+    },
+    {
+      "ms": 1797586722617,
+      "cpu_percent": 13.020833333333334,
+      "ram_used_bytes": 3711193088,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243408896
+    },
+    {
+      "ms": 1797586723632,
+      "cpu_percent": 13.554987212276215,
+      "ram_used_bytes": 3718795264,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243408896
+    },
+    {
+      "ms": 1797586724638,
+      "cpu_percent": 11.311053984575835,
+      "ram_used_bytes": 3730948096,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243408896
+    },
+    {
+      "ms": 1797586725652,
+      "cpu_percent": 9.844559585492227,
+      "ram_used_bytes": 3698270208,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243408896
+    },
+    {
+      "ms": 1797586726652,
+      "cpu_percent": 13.020833333333334,
+      "ram_used_bytes": 3712737280,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243408896
+    },
+    {
+      "ms": 1797586727670,
+      "cpu_percent": 6.683804627249358,
+      "ram_used_bytes": 3714355200,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243380224
+    },
+    {
+      "ms": 1797586728671,
+      "cpu_percent": 10.56701030927835,
+      "ram_used_bytes": 3737587712,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586729678,
+      "cpu_percent": 9.043927648578812,
+      "ram_used_bytes": 3753603072,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586730682,
+      "cpu_percent": 7.83289817232376,
+      "ram_used_bytes": 3766726656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586731695,
+      "cpu_percent": 15.856777493606138,
+      "ram_used_bytes": 3783647232,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586732699,
+      "cpu_percent": 10.9375,
+      "ram_used_bytes": 3791228928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 52895744,
+      "ollama_private_bytes": 75390976,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586733715,
+      "cpu_percent": 26.153846153846153,
+      "ram_used_bytes": 3926028288,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 148500480,
+      "ollama_private_bytes": 159809536,
+      "ollama_cpu_percent": 9.26314017191201,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586734733,
+      "cpu_percent": 23.969072164948454,
+      "ram_used_bytes": 4540678144,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 812032000,
+      "ollama_private_bytes": 3689918464,
+      "ollama_cpu_percent": 14.834837229792356,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586735749,
+      "cpu_percent": 30.867346938775512,
+      "ram_used_bytes": 8103800832,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2442498048,
+      "ollama_private_bytes": 3689709568,
+      "ollama_cpu_percent": 14.342528024807978,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586736775,
+      "cpu_percent": 48.10126582278481,
+      "ram_used_bytes": 8100212736,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2442301440,
+      "ollama_private_bytes": 3689512960,
+      "ollama_cpu_percent": 3.5662199688820166,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586737783,
+      "cpu_percent": 44.50127877237852,
+      "ram_used_bytes": 6173274112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2442342400,
+      "ollama_private_bytes": 3689549824,
+      "ollama_cpu_percent": 6.682080602356717,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586738788,
+      "cpu_percent": 42.1875,
+      "ram_used_bytes": 6324703232,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2580066304,
+      "ollama_private_bytes": 3689570304,
+      "ollama_cpu_percent": 9.586102877633278,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586739794,
+      "cpu_percent": 45.572916666666664,
+      "ram_used_bytes": 6872567808,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3098218496,
+      "ollama_private_bytes": 3689586688,
+      "ollama_cpu_percent": 9.065327781366049,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586740806,
+      "cpu_percent": 49.743589743589745,
+      "ram_used_bytes": 7265058816,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3478298624,
+      "ollama_private_bytes": 3689603072,
+      "ollama_cpu_percent": 10.071852908552815,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586741818,
+      "cpu_percent": 61.02564102564103,
+      "ram_used_bytes": 7399804928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3701125120,
+      "ollama_private_bytes": 3902541824,
+      "ollama_cpu_percent": 19.273507314040067,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586742831,
+      "cpu_percent": 49.743589743589745,
+      "ram_used_bytes": 7532167168,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3820122112,
+      "ollama_private_bytes": 4242653184,
+      "ollama_cpu_percent": 11.786863980819527,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586743845,
+      "cpu_percent": 48.717948717948715,
+      "ram_used_bytes": 7823773696,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4083765248,
+      "ollama_private_bytes": 4552159232,
+      "ollama_cpu_percent": 10.274155904940425,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586744851,
+      "cpu_percent": 50.78125,
+      "ram_used_bytes": 8142077952,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4380577792,
+      "ollama_private_bytes": 5170577408,
+      "ollama_cpu_percent": 9.068209417194762,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586745869,
+      "cpu_percent": 53.84615384615385,
+      "ram_used_bytes": 8416112640,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4673945600,
+      "ollama_private_bytes": 5170601984,
+      "ollama_cpu_percent": 10.214539319700561,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586746882,
+      "cpu_percent": 70.51282051282051,
+      "ram_used_bytes": 8709128192,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4942839808,
+      "ollama_private_bytes": 5176901632,
+      "ollama_cpu_percent": 11.0737544100944,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586747895,
+      "cpu_percent": 85.38461538461539,
+      "ram_used_bytes": 8674476032,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4978241536,
+      "ollama_private_bytes": 5506867200,
+      "ollama_cpu_percent": 29.010146605307117,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586748913,
+      "cpu_percent": 91.53846153846153,
+      "ram_used_bytes": 8679108608,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4987658240,
+      "ollama_private_bytes": 5506867200,
+      "ollama_cpu_percent": 34.24345579855976,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586749934,
+      "cpu_percent": 90.76923076923077,
+      "ram_used_bytes": 8669237248,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 4987789312,
+      "ollama_private_bytes": 5506867200,
+      "ollama_cpu_percent": 32.01536230023145,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586750947,
+      "cpu_percent": 94.87179487179488,
+      "ram_used_bytes": 8713629696,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5002547200,
+      "ollama_private_bytes": 5518577664,
+      "ollama_cpu_percent": 37.965386271906596,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586751978,
+      "cpu_percent": 94.1919191919192,
+      "ram_used_bytes": 8745504768,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5001486336,
+      "ollama_private_bytes": 5517516800,
+      "ollama_cpu_percent": 36.630984510548366,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586753001,
+      "cpu_percent": 83.84615384615384,
+      "ram_used_bytes": 8704860160,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5001531392,
+      "ollama_private_bytes": 5517590528,
+      "ollama_cpu_percent": 36.61863743645958,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586754015,
+      "cpu_percent": 76.01010101010101,
+      "ram_used_bytes": 8713826304,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5001490432,
+      "ollama_private_bytes": 5517520896,
+      "ollama_cpu_percent": 31.863269544964165,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586755034,
+      "cpu_percent": 54.75578406169666,
+      "ram_used_bytes": 8734937088,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5001506816,
+      "ollama_private_bytes": 5517574144,
+      "ollama_cpu_percent": 48.838445637497436,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586756043,
+      "cpu_percent": 55.38461538461539,
+      "ram_used_bytes": 8739803136,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5002637312,
+      "ollama_private_bytes": 5518626816,
+      "ollama_cpu_percent": 49.25233978629567,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586757061,
+      "cpu_percent": 53.72750642673522,
+      "ram_used_bytes": 8737361920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5002641408,
+      "ollama_private_bytes": 5518614528,
+      "ollama_cpu_percent": 49.92798571689671,
+      "app_working_set_bytes": 243335168
+    },
+    {
+      "ms": 1797586758073,
+      "cpu_percent": 54.02597402597402,
+      "ram_used_bytes": 8753242112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5002633216,
+      "ollama_private_bytes": 5518606336,
+      "ollama_cpu_percent": 49.890624937250905,
+      "app_working_set_bytes": 243519488
+    },
+    {
+      "ms": 1797586759077,
+      "cpu_percent": 53.333333333333336,
+      "ram_used_bytes": 8761974784,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5002711040,
+      "ollama_private_bytes": 5518680064,
+      "ollama_cpu_percent": 49.77785140475093,
+      "app_working_set_bytes": 242954240
+    },
+    {
+      "ms": 1797586760089,
+      "cpu_percent": 57.4025974025974,
+      "ram_used_bytes": 8749494272,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5005824000,
+      "ollama_private_bytes": 5521797120,
+      "ollama_cpu_percent": 49.93267140360324,
+      "app_working_set_bytes": 242954240
+    },
+    {
+      "ms": 1797586761105,
+      "cpu_percent": 62.88659793814433,
+      "ram_used_bytes": 8716558336,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5005840384,
+      "ollama_private_bytes": 5521813504,
+      "ollama_cpu_percent": 49.52336537216904,
+      "app_working_set_bytes": 242954240
+    },
+    {
+      "ms": 1797586762123,
+      "cpu_percent": 85.85858585858585,
+      "ram_used_bytes": 8740442112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5007896576,
+      "ollama_private_bytes": 5523849216,
+      "ollama_cpu_percent": 49.31897174688751,
+      "app_working_set_bytes": 242913280
+    },
+    {
+      "ms": 1797586763133,
+      "cpu_percent": 67.87564766839378,
+      "ram_used_bytes": 8688799744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5005545472,
+      "ollama_private_bytes": 5521494016,
+      "ollama_cpu_percent": 49.24579573945413,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586764150,
+      "cpu_percent": 76.92307692307692,
+      "ram_used_bytes": 8688017408,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5008834560,
+      "ollama_private_bytes": 5524819968,
+      "ollama_cpu_percent": 50.039450178715626,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586765164,
+      "cpu_percent": 75.8974358974359,
+      "ram_used_bytes": 8671068160,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5010620416,
+      "ollama_private_bytes": 5526597632,
+      "ollama_cpu_percent": 49.46299892942572,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586766166,
+      "cpu_percent": 59.007832898172325,
+      "ram_used_bytes": 8653156352,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5008384000,
+      "ollama_private_bytes": 5524357120,
+      "ollama_cpu_percent": 49.35512243744479,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586767180,
+      "cpu_percent": 52.44215938303342,
+      "ram_used_bytes": 8656183296,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5008326656,
+      "ollama_private_bytes": 5524299776,
+      "ollama_cpu_percent": 50.35355015629557,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586768199,
+      "cpu_percent": 50.76923076923077,
+      "ram_used_bytes": 8643674112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5004275712,
+      "ollama_private_bytes": 5520236544,
+      "ollama_cpu_percent": 50.48834252157614,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586769204,
+      "cpu_percent": 51.41388174807198,
+      "ram_used_bytes": 8632709120,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5008277504,
+      "ollama_private_bytes": 5524238336,
+      "ollama_cpu_percent": 49.631047754101026,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586770217,
+      "cpu_percent": 50.78125,
+      "ram_used_bytes": 8624037888,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5004300288,
+      "ollama_private_bytes": 5520244736,
+      "ollama_cpu_percent": 49.530083334364924,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586771218,
+      "cpu_percent": 49.87212276214834,
+      "ram_used_bytes": 8634146816,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5011562496,
+      "ollama_private_bytes": 5527511040,
+      "ollama_cpu_percent": 49.00076031757532,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586772232,
+      "cpu_percent": 51.54639175257732,
+      "ram_used_bytes": 8620826624,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5011562496,
+      "ollama_private_bytes": 5527511040,
+      "ollama_cpu_percent": 49.29092539276227,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586773235,
+      "cpu_percent": 50.64935064935065,
+      "ram_used_bytes": 8621682688,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013532672,
+      "ollama_private_bytes": 5529477120,
+      "ollama_cpu_percent": 50.09168782539564,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586774239,
+      "cpu_percent": 53.48837209302326,
+      "ram_used_bytes": 8620032000,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5011230720,
+      "ollama_private_bytes": 5527175168,
+      "ollama_cpu_percent": 49.0380887771361,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586775246,
+      "cpu_percent": 52.83505154639175,
+      "ram_used_bytes": 8618569728,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5011234816,
+      "ollama_private_bytes": 5527179264,
+      "ollama_cpu_percent": 51.19491030502817,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586776258,
+      "cpu_percent": 51.302083333333336,
+      "ram_used_bytes": 8609574912,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013508096,
+      "ollama_private_bytes": 5529444352,
+      "ollama_cpu_percent": 49.14078323332167,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586777271,
+      "cpu_percent": 50.76923076923077,
+      "ram_used_bytes": 8599023616,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5012385792,
+      "ollama_private_bytes": 5528322048,
+      "ollama_cpu_percent": 50.92046926329382,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586778289,
+      "cpu_percent": 50.89514066496164,
+      "ram_used_bytes": 8608948224,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015265280,
+      "ollama_private_bytes": 5531201536,
+      "ollama_cpu_percent": 49.650182625861206,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586779290,
+      "cpu_percent": 50.391644908616186,
+      "ram_used_bytes": 8604143616,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013475328,
+      "ollama_private_bytes": 5529411584,
+      "ollama_cpu_percent": 49.65047066857742,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586780304,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8592748544,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015293952,
+      "ollama_private_bytes": 5531226112,
+      "ollama_cpu_percent": 49.41820930548821,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586781313,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8583086080,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013356544,
+      "ollama_private_bytes": 5529288704,
+      "ollama_cpu_percent": 49.70830159007535,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586782322,
+      "cpu_percent": 51.16883116883117,
+      "ram_used_bytes": 8589586432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013401600,
+      "ollama_private_bytes": 5529333760,
+      "ollama_cpu_percent": 49.55989327970814,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586783329,
+      "cpu_percent": 51.41388174807198,
+      "ram_used_bytes": 8578420736,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013258240,
+      "ollama_private_bytes": 5529190400,
+      "ollama_cpu_percent": 49.91018690313038,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586784334,
+      "cpu_percent": 53.506493506493506,
+      "ram_used_bytes": 8578199552,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013348352,
+      "ollama_private_bytes": 5529276416,
+      "ollama_cpu_percent": 49.77462051829279,
+      "app_working_set_bytes": 242880512
+    },
+    {
+      "ms": 1797586785337,
+      "cpu_percent": 54.02597402597402,
+      "ram_used_bytes": 8600662016,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013315584,
+      "ollama_private_bytes": 5529243648,
+      "ollama_cpu_percent": 49.32541933460126,
+      "app_working_set_bytes": 242851840
+    },
+    {
+      "ms": 1797586786354,
+      "cpu_percent": 50.6426735218509,
+      "ram_used_bytes": 8596021248,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013319680,
+      "ollama_private_bytes": 5529247744,
+      "ollama_cpu_percent": 48.9121126672843,
+      "app_working_set_bytes": 242700288
+    },
+    {
+      "ms": 1797586787367,
+      "cpu_percent": 49.48717948717949,
+      "ram_used_bytes": 8591028224,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015228416,
+      "ollama_private_bytes": 5531148288,
+      "ollama_cpu_percent": 48.59187112974205,
+      "app_working_set_bytes": 242700288
+    },
+    {
+      "ms": 1797586788381,
+      "cpu_percent": 57.94871794871795,
+      "ram_used_bytes": 8594665472,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013094400,
+      "ollama_private_bytes": 5529001984,
+      "ollama_cpu_percent": 49.614661994937734,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586789399,
+      "cpu_percent": 52.30769230769231,
+      "ram_used_bytes": 8592326656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013102592,
+      "ollama_private_bytes": 5529010176,
+      "ollama_cpu_percent": 50.09580280433831,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586790418,
+      "cpu_percent": 52.82051282051282,
+      "ram_used_bytes": 8594976768,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015359488,
+      "ollama_private_bytes": 5531262976,
+      "ollama_cpu_percent": 50.42417822083713,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586791420,
+      "cpu_percent": 51.42118863049095,
+      "ram_used_bytes": 8587034624,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013319680,
+      "ollama_private_bytes": 5529219072,
+      "ollama_cpu_percent": 50.06480346656209,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586792425,
+      "cpu_percent": 50.90439276485788,
+      "ram_used_bytes": 8580374528,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015355392,
+      "ollama_private_bytes": 5531254784,
+      "ollama_cpu_percent": 48.44255657394288,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586793435,
+      "cpu_percent": 51.93798449612403,
+      "ram_used_bytes": 8575668224,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013549056,
+      "ollama_private_bytes": 5529448448,
+      "ollama_cpu_percent": 50.597963009444086,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586794454,
+      "cpu_percent": 49.87212276214834,
+      "ram_used_bytes": 8571617280,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015351296,
+      "ollama_private_bytes": 5531226112,
+      "ollama_cpu_percent": 49.580874162866,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586795456,
+      "cpu_percent": 50.259067357512954,
+      "ram_used_bytes": 8564158464,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013458944,
+      "ollama_private_bytes": 5529333760,
+      "ollama_cpu_percent": 49.30889811060087,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586796457,
+      "cpu_percent": 51.174934725848566,
+      "ram_used_bytes": 8561856512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013463040,
+      "ollama_private_bytes": 5529337856,
+      "ollama_cpu_percent": 50.24853791230463,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586797475,
+      "cpu_percent": 50.12853470437018,
+      "ram_used_bytes": 8560132096,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5007060992,
+      "ollama_private_bytes": 5522923520,
+      "ollama_cpu_percent": 50.03127616712687,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586798479,
+      "cpu_percent": 51.295336787564764,
+      "ram_used_bytes": 8557924352,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013372928,
+      "ollama_private_bytes": 5529243648,
+      "ollama_cpu_percent": 50.39998920168585,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586799489,
+      "cpu_percent": 50.77319587628866,
+      "ram_used_bytes": 8554934272,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5006200832,
+      "ollama_private_bytes": 5522051072,
+      "ollama_cpu_percent": 50.047092559871096,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586800502,
+      "cpu_percent": 51.66240409207161,
+      "ram_used_bytes": 8552787968,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013454848,
+      "ollama_private_bytes": 5529313280,
+      "ollama_cpu_percent": 50.60310267606884,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586801507,
+      "cpu_percent": 50.260416666666664,
+      "ram_used_bytes": 8552820736,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015400448,
+      "ollama_private_bytes": 5531242496,
+      "ollama_cpu_percent": 49.503964265017565,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586802524,
+      "cpu_percent": 50.76923076923077,
+      "ram_used_bytes": 8552509440,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013139456,
+      "ollama_private_bytes": 5528981504,
+      "ollama_cpu_percent": 49.658166695679185,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586803538,
+      "cpu_percent": 50.38560411311054,
+      "ram_used_bytes": 8550346752,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013139456,
+      "ollama_private_bytes": 5528981504,
+      "ollama_cpu_percent": 49.58421686755737,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586804542,
+      "cpu_percent": 50.63938618925831,
+      "ram_used_bytes": 8533155840,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015425024,
+      "ollama_private_bytes": 5531242496,
+      "ollama_cpu_percent": 50.55867050895121,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586805547,
+      "cpu_percent": 51.047120418848166,
+      "ram_used_bytes": 8533041152,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013368832,
+      "ollama_private_bytes": 5529182208,
+      "ollama_cpu_percent": 50.02538739162299,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586806554,
+      "cpu_percent": 50.51813471502591,
+      "ram_used_bytes": 8548593664,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013450752,
+      "ollama_private_bytes": 5529255936,
+      "ollama_cpu_percent": 50.17324812231679,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586807559,
+      "cpu_percent": 51.66240409207161,
+      "ram_used_bytes": 8547872768,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013610496,
+      "ollama_private_bytes": 5529456640,
+      "ollama_cpu_percent": 51.568739506513225,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586808578,
+      "cpu_percent": 51.150895140664964,
+      "ram_used_bytes": 8545685504,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015433216,
+      "ollama_private_bytes": 5531238400,
+      "ollama_cpu_percent": 49.337228317828846,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586809589,
+      "cpu_percent": 50,
+      "ram_used_bytes": 8541036544,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5010399232,
+      "ollama_private_bytes": 5526196224,
+      "ollama_cpu_percent": 49.22487329074327,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586810597,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8539222016,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013676032,
+      "ollama_private_bytes": 5529481216,
+      "ollama_cpu_percent": 50.33003619253047,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586811611,
+      "cpu_percent": 50.51546391752577,
+      "ram_used_bytes": 8533254144,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5006237696,
+      "ollama_private_bytes": 5522030592,
+      "ollama_cpu_percent": 50.10169070791425,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586812625,
+      "cpu_percent": 59.007832898172325,
+      "ram_used_bytes": 8542662656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013565440,
+      "ollama_private_bytes": 5529366528,
+      "ollama_cpu_percent": 50.465176506504136,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586813632,
+      "cpu_percent": 51.406649616368284,
+      "ram_used_bytes": 8536383488,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5006258176,
+      "ollama_private_bytes": 5522051072,
+      "ollama_cpu_percent": 49.418409563372016,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586814639,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8536326144,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013630976,
+      "ollama_private_bytes": 5529432064,
+      "ollama_cpu_percent": 50.77911431293537,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586815649,
+      "cpu_percent": 50.64935064935065,
+      "ram_used_bytes": 8536289280,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013667840,
+      "ollama_private_bytes": 5529468928,
+      "ollama_cpu_percent": 49.78424529568708,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586816667,
+      "cpu_percent": 51.15681233933162,
+      "ram_used_bytes": 8535818240,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013278720,
+      "ollama_private_bytes": 5529079808,
+      "ollama_cpu_percent": 50.40884861759946,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586817672,
+      "cpu_percent": 52.18508997429306,
+      "ram_used_bytes": 8535691264,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013282816,
+      "ollama_private_bytes": 5529083904,
+      "ollama_cpu_percent": 51.02400251960098,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586818677,
+      "cpu_percent": 50.38961038961039,
+      "ram_used_bytes": 8535683072,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013282816,
+      "ollama_private_bytes": 5529083904,
+      "ollama_cpu_percent": 49.793977418431304,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586819681,
+      "cpu_percent": 51.302083333333336,
+      "ram_used_bytes": 8535613440,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013508096,
+      "ollama_private_bytes": 5529305088,
+      "ollama_cpu_percent": 49.74844202804155,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586820692,
+      "cpu_percent": 50.38560411311054,
+      "ram_used_bytes": 8535592960,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013516288,
+      "ollama_private_bytes": 5529313280,
+      "ollama_cpu_percent": 50.469154669921714,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586821696,
+      "cpu_percent": 49.61038961038961,
+      "ram_used_bytes": 8536723456,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013745664,
+      "ollama_private_bytes": 5529546752,
+      "ollama_cpu_percent": 48.770012805884434,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586822703,
+      "cpu_percent": 50.6426735218509,
+      "ram_used_bytes": 8536956928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5010534400,
+      "ollama_private_bytes": 5526327296,
+      "ollama_cpu_percent": 50.951263503605524,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586823723,
+      "cpu_percent": 49.87212276214834,
+      "ram_used_bytes": 8536731648,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5006266368,
+      "ollama_private_bytes": 5522042880,
+      "ollama_cpu_percent": 49.618530283827965,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586824739,
+      "cpu_percent": 51.282051282051285,
+      "ram_used_bytes": 8536506368,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5010345984,
+      "ollama_private_bytes": 5526122496,
+      "ollama_cpu_percent": 50.42025822707115,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586825746,
+      "cpu_percent": 52.604166666666664,
+      "ram_used_bytes": 8528830464,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013770240,
+      "ollama_private_bytes": 5529550848,
+      "ollama_cpu_percent": 50.03615462165263,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586826754,
+      "cpu_percent": 50.89974293059126,
+      "ram_used_bytes": 8522563584,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013618688,
+      "ollama_private_bytes": 5529395200,
+      "ollama_cpu_percent": 49.48549926415075,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586827775,
+      "cpu_percent": 50.12787723785166,
+      "ram_used_bytes": 8522526720,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013749760,
+      "ollama_private_bytes": 5529518080,
+      "ollama_cpu_percent": 49.6277521566233,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586828786,
+      "cpu_percent": 50.51282051282051,
+      "ram_used_bytes": 8521736192,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013684224,
+      "ollama_private_bytes": 5529448448,
+      "ollama_cpu_percent": 49.30735006916846,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586829798,
+      "cpu_percent": 50.38560411311054,
+      "ram_used_bytes": 8521506816,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013684224,
+      "ollama_private_bytes": 5529448448,
+      "ollama_cpu_percent": 50.447530960287786,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586830808,
+      "cpu_percent": 51.295336787564764,
+      "ram_used_bytes": 8521465856,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015625728,
+      "ollama_private_bytes": 5531385856,
+      "ollama_cpu_percent": 50.76614513910028,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586831829,
+      "cpu_percent": 50.89058524173028,
+      "ram_used_bytes": 8521318400,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013405696,
+      "ollama_private_bytes": 5529190400,
+      "ollama_cpu_percent": 50.29295025712849,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586832843,
+      "cpu_percent": 51.794871794871796,
+      "ram_used_bytes": 8534839296,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013364736,
+      "ollama_private_bytes": 5529120768,
+      "ollama_cpu_percent": 50.065024762254545,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586833852,
+      "cpu_percent": 51.03626943005181,
+      "ram_used_bytes": 8533884928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015638016,
+      "ollama_private_bytes": 5531398144,
+      "ollama_cpu_percent": 49.26487195367461,
+      "app_working_set_bytes": 242798592
+    },
+    {
+      "ms": 1797586834853,
+      "cpu_percent": 51.822916666666664,
+      "ram_used_bytes": 8527908864,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013585920,
+      "ollama_private_bytes": 5529337856,
+      "ollama_cpu_percent": 50.232241402463494,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586835866,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8529051648,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015633920,
+      "ollama_private_bytes": 5531385856,
+      "ollama_cpu_percent": 50.623205893025606,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586836883,
+      "cpu_percent": 51.282051282051285,
+      "ram_used_bytes": 8534003712,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013794816,
+      "ollama_private_bytes": 5529542656,
+      "ollama_cpu_percent": 50.42904065283987,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586837897,
+      "cpu_percent": 50.89974293059126,
+      "ram_used_bytes": 8529547264,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015629824,
+      "ollama_private_bytes": 5531381760,
+      "ollama_cpu_percent": 50.048282455218754,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586838901,
+      "cpu_percent": 50.78125,
+      "ram_used_bytes": 8523988992,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013733376,
+      "ollama_private_bytes": 5529481216,
+      "ollama_cpu_percent": 50.1272541843788,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586839921,
+      "cpu_percent": 50.63938618925831,
+      "ram_used_bytes": 8521658368,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013819392,
+      "ollama_private_bytes": 5529559040,
+      "ollama_cpu_percent": 50.778060214581224,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586840935,
+      "cpu_percent": 50.50761421319797,
+      "ram_used_bytes": 8514891776,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013647360,
+      "ollama_private_bytes": 5529382912,
+      "ollama_cpu_percent": 49.89807895159662,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586841943,
+      "cpu_percent": 49.48186528497409,
+      "ram_used_bytes": 8513957888,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013774336,
+      "ollama_private_bytes": 5529509888,
+      "ollama_cpu_percent": 49.01627655736962,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586842952,
+      "cpu_percent": 50.6426735218509,
+      "ram_used_bytes": 8511688704,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5010575360,
+      "ollama_private_bytes": 5526298624,
+      "ollama_cpu_percent": 50.31759848872499,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586843968,
+      "cpu_percent": 50.51282051282051,
+      "ram_used_bytes": 8511328256,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013729280,
+      "ollama_private_bytes": 5529460736,
+      "ollama_cpu_percent": 50.03010303602811,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586844988,
+      "cpu_percent": 52.44215938303342,
+      "ram_used_bytes": 8527212544,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015191552,
+      "ollama_private_bytes": 5530951680,
+      "ollama_cpu_percent": 50.33198959900106,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586845996,
+      "cpu_percent": 51.282051282051285,
+      "ram_used_bytes": 8522125312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5012877312,
+      "ollama_private_bytes": 5528604672,
+      "ollama_cpu_percent": 50.815086786101,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586847010,
+      "cpu_percent": 50.77720207253886,
+      "ram_used_bytes": 8519909376,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5012885504,
+      "ollama_private_bytes": 5528612864,
+      "ollama_cpu_percent": 50.205940132026996,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586848012,
+      "cpu_percent": 51.28865979381443,
+      "ram_used_bytes": 8524455936,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015175168,
+      "ollama_private_bytes": 5530939392,
+      "ollama_cpu_percent": 50.569062214947145,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586849023,
+      "cpu_percent": 51.03626943005181,
+      "ram_used_bytes": 8521854976,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013090304,
+      "ollama_private_bytes": 5528813568,
+      "ollama_cpu_percent": 48.95864326731189,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586850031,
+      "cpu_percent": 51.66240409207161,
+      "ram_used_bytes": 8520990720,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015138304,
+      "ollama_private_bytes": 5530869760,
+      "ollama_cpu_percent": 51.145723726498204,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586851039,
+      "cpu_percent": 51.174934725848566,
+      "ram_used_bytes": 8524509184,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013303296,
+      "ollama_private_bytes": 5529030656,
+      "ollama_cpu_percent": 49.587388300688744,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586852053,
+      "cpu_percent": 50.51282051282051,
+      "ram_used_bytes": 8524836864,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015142400,
+      "ollama_private_bytes": 5530873856,
+      "ollama_cpu_percent": 50.691599333401264,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586853057,
+      "cpu_percent": 51.302083333333336,
+      "ram_used_bytes": 8517480448,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013237760,
+      "ollama_private_bytes": 5528965120,
+      "ollama_cpu_percent": 50.459329569214795,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586854071,
+      "cpu_percent": 51.02564102564103,
+      "ram_used_bytes": 8516521984,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013254144,
+      "ollama_private_bytes": 5528981504,
+      "ollama_cpu_percent": 50.12879367306797,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586855082,
+      "cpu_percent": 50.25773195876289,
+      "ram_used_bytes": 8521723904,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5009997824,
+      "ollama_private_bytes": 5525716992,
+      "ollama_cpu_percent": 49.41149427968158,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586856091,
+      "cpu_percent": 50.51020408163265,
+      "ram_used_bytes": 8522608640,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013139456,
+      "ollama_private_bytes": 5528866816,
+      "ollama_cpu_percent": 50.61097737143061,
+      "app_working_set_bytes": 242790400
+    },
+    {
+      "ms": 1797586857098,
+      "cpu_percent": 50.260416666666664,
+      "ram_used_bytes": 8518541312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5006819328,
+      "ollama_private_bytes": 5522530304,
+      "ollama_cpu_percent": 49.43738741528051,
+      "app_working_set_bytes": 242782208
+    },
+    {
+      "ms": 1797586858115,
+      "cpu_percent": 50.38560411311054,
+      "ram_used_bytes": 8514576384,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5013204992,
+      "ollama_private_bytes": 5528924160,
+      "ollama_cpu_percent": 49.90210956515716,
+      "app_working_set_bytes": 242782208
+    },
+    {
+      "ms": 1797586859122,
+      "cpu_percent": 49.87212276214834,
+      "ram_used_bytes": 8523616256,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5015146496,
+      "ollama_private_bytes": 5530869760,
+      "ollama_cpu_percent": 49.890082583648805,
+      "app_working_set_bytes": 242782208
+    },
+    {
+      "ms": 1797586860135,
+      "cpu_percent": 51.822916666666664,
+      "ram_used_bytes": 8509816832,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5012873216,
+      "ollama_private_bytes": 5528592384,
+      "ollama_cpu_percent": 49.379146120003,
+      "app_working_set_bytes": 242782208
+    },
+    {
+      "ms": 1797586861141,
+      "cpu_percent": 51.53846153846154,
+      "ram_used_bytes": 8516321280,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 5012885504,
+      "ollama_private_bytes": 5528604672,
+      "ollama_cpu_percent": 50.43394671275244,
+      "app_working_set_bytes": 242737152
+    },
+    {
+      "ms": 1797586862145,
+      "cpu_percent": 48.56396866840731,
+      "ram_used_bytes": 4273192960,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 769884160,
+      "ollama_private_bytes": 4508876800,
+      "ollama_cpu_percent": 46.19292564042656,
+      "app_working_set_bytes": 242683904
+    },
+    {
+      "ms": 1797586863159,
+      "cpu_percent": 17.875647668393782,
+      "ram_used_bytes": 3547561984,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242683904
+    },
+    {
+      "ms": 1797586864170,
+      "cpu_percent": 17.737789203084834,
+      "ram_used_bytes": 3554041856,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586865195,
+      "cpu_percent": 14.83375959079284,
+      "ram_used_bytes": 3558686720,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586866199,
+      "cpu_percent": 0.25906735751295334,
+      "ram_used_bytes": 3558297600,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586867215,
+      "cpu_percent": 2.5974025974025974,
+      "ram_used_bytes": 3558060032,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586868240,
+      "cpu_percent": 2.512562814070352,
+      "ram_used_bytes": 3557330944,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586869257,
+      "cpu_percent": 4.030226700251889,
+      "ram_used_bytes": 3556823040,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586870269,
+      "cpu_percent": 1.0416666666666667,
+      "ram_used_bytes": 3556184064,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586871282,
+      "cpu_percent": 2.0725388601036268,
+      "ram_used_bytes": 3554942976,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586872306,
+      "cpu_percent": 1.0126582278481013,
+      "ram_used_bytes": 3555565568,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586873339,
+      "cpu_percent": 1.7721518987341771,
+      "ram_used_bytes": 3554717696,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586874357,
+      "cpu_percent": 1.278772378516624,
+      "ram_used_bytes": 3553538048,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586875381,
+      "cpu_percent": 1.5151515151515151,
+      "ram_used_bytes": 3552931840,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586876390,
+      "cpu_percent": 0.25906735751295334,
+      "ram_used_bytes": 3552337920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586877409,
+      "cpu_percent": 2.056555269922879,
+      "ram_used_bytes": 3551518720,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53612544,
+      "ollama_private_bytes": 75575296,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586878433,
+      "cpu_percent": 1.2594458438287153,
+      "ram_used_bytes": 3550670848,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53571584,
+      "ollama_private_bytes": 75509760,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586879450,
+      "cpu_percent": 1.2953367875647668,
+      "ram_used_bytes": 3549880320,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586880473,
+      "cpu_percent": 1.7632241813602014,
+      "ram_used_bytes": 3549544448,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586881482,
+      "cpu_percent": 1.0362694300518134,
+      "ram_used_bytes": 3548839936,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586882507,
+      "cpu_percent": 0.5037783375314862,
+      "ram_used_bytes": 3548069888,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586883516,
+      "cpu_percent": 1.8229166666666667,
+      "ram_used_bytes": 3554082816,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586884533,
+      "cpu_percent": 1.5384615384615385,
+      "ram_used_bytes": 3553361920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586885550,
+      "cpu_percent": 2.0408163265306123,
+      "ram_used_bytes": 3553038336,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586886566,
+      "cpu_percent": 1.8041237113402062,
+      "ram_used_bytes": 3548352512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586887577,
+      "cpu_percent": 1.288659793814433,
+      "ram_used_bytes": 3543506944,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586888603,
+      "cpu_percent": 0.7575757575757576,
+      "ram_used_bytes": 3547025408,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586889618,
+      "cpu_percent": 2.051282051282051,
+      "ram_used_bytes": 3546529792,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586890633,
+      "cpu_percent": 1.8087855297157622,
+      "ram_used_bytes": 3545882624,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586891656,
+      "cpu_percent": 1.5228426395939085,
+      "ram_used_bytes": 3545686016,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53567488,
+      "ollama_private_bytes": 75505664,
+      "ollama_cpu_percent": 0,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586892675,
+      "cpu_percent": 14.105793450881611,
+      "ram_used_bytes": 3523891200,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 58204160,
+      "ollama_private_bytes": 76054528,
+      "ollama_cpu_percent": 1.2711070891248966,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586893689,
+      "cpu_percent": 15.051020408163266,
+      "ram_used_bytes": 4216107008,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 742866944,
+      "ollama_private_bytes": 2620125184,
+      "ollama_cpu_percent": 13.342902781097951,
+      "app_working_set_bytes": 242704384
+    },
+    {
+      "ms": 1797586894692,
+      "cpu_percent": 11.87335092348285,
+      "ram_used_bytes": 5416079360,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 1917067264,
+      "ollama_private_bytes": 2619863040,
+      "ollama_cpu_percent": 9.357955419997909,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586895718,
+      "cpu_percent": 29.47103274559194,
+      "ram_used_bytes": 5911339008,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2436235264,
+      "ollama_private_bytes": 2619789312,
+      "ollama_cpu_percent": 11.293600361027416,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586896725,
+      "cpu_percent": 56.15384615384615,
+      "ram_used_bytes": 6314577920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2827972608,
+      "ollama_private_bytes": 2877767680,
+      "ollama_cpu_percent": 9.750773033074921,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586897734,
+      "cpu_percent": 68.22916666666667,
+      "ram_used_bytes": 6411337728,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 2920321024,
+      "ollama_private_bytes": 3887812608,
+      "ollama_cpu_percent": 20.64199647540388,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586898734,
+      "cpu_percent": 27.131782945736433,
+      "ram_used_bytes": 6777286656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3289411584,
+      "ollama_private_bytes": 3883864064,
+      "ollama_cpu_percent": 11.161382114590777,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586899735,
+      "cpu_percent": 22.53886010362694,
+      "ram_used_bytes": 7190298624,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3683848192,
+      "ollama_private_bytes": 4163821568,
+      "ollama_cpu_percent": 18.18586249090329,
+      "app_working_set_bytes": 242671616
+    },
+    {
+      "ms": 1797586900748,
+      "cpu_percent": 65.72890025575448,
+      "ram_used_bytes": 7233605632,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3701096448,
+      "ollama_private_bytes": 4164685824,
+      "ollama_cpu_percent": 38.83559212247752,
+      "app_working_set_bytes": 242692096
+    },
+    {
+      "ms": 1797586901765,
+      "cpu_percent": 56.21761658031088,
+      "ram_used_bytes": 7227985920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3700928512,
+      "ollama_private_bytes": 4163653632,
+      "ollama_cpu_percent": 49.65809836144973,
+      "app_working_set_bytes": 242692096
+    },
+    {
+      "ms": 1797586902771,
+      "cpu_percent": 51.55440414507772,
+      "ram_used_bytes": 7225503744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3700928512,
+      "ollama_private_bytes": 4163653632,
+      "ollama_cpu_percent": 48.670389574532415,
+      "app_working_set_bytes": 242692096
+    },
+    {
+      "ms": 1797586903784,
+      "cpu_percent": 52.95629820051414,
+      "ram_used_bytes": 7222767616,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3700928512,
+      "ollama_private_bytes": 4163653632,
+      "ollama_cpu_percent": 49.87279127083928,
+      "app_working_set_bytes": 242692096
+    },
+    {
+      "ms": 1797586904825,
+      "cpu_percent": 82.95739348370927,
+      "ram_used_bytes": 7356563456,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3714383872,
+      "ollama_private_bytes": 4175814656,
+      "ollama_cpu_percent": 47.427338787520405,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586905839,
+      "cpu_percent": 95.8974358974359,
+      "ram_used_bytes": 7431483392,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3717685248,
+      "ollama_private_bytes": 4179042304,
+      "ollama_cpu_percent": 45.88137600409928,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586906845,
+      "cpu_percent": 74.35897435897436,
+      "ram_used_bytes": 7429279744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3717734400,
+      "ollama_private_bytes": 4179050496,
+      "ollama_cpu_percent": 50.167134964976405,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586907848,
+      "cpu_percent": 74.21875,
+      "ram_used_bytes": 7453986816,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3729563648,
+      "ollama_private_bytes": 4190842880,
+      "ollama_cpu_percent": 49.38825277096604,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586908864,
+      "cpu_percent": 79.23076923076923,
+      "ram_used_bytes": 7468380160,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3729485824,
+      "ollama_private_bytes": 4190765056,
+      "ollama_cpu_percent": 49.75954219349796,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586909874,
+      "cpu_percent": 83.33333333333333,
+      "ram_used_bytes": 7476039680,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3729494016,
+      "ollama_private_bytes": 4190773248,
+      "ollama_cpu_percent": 50.01415493394449,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586910888,
+      "cpu_percent": 85.64102564102564,
+      "ram_used_bytes": 7508803584,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746426880,
+      "ollama_private_bytes": 4207747072,
+      "ollama_cpu_percent": 47.43488860528209,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586911898,
+      "cpu_percent": 89.32291666666667,
+      "ram_used_bytes": 7535280128,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746414592,
+      "ollama_private_bytes": 4207734784,
+      "ollama_cpu_percent": 49.520419497376665,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586912899,
+      "cpu_percent": 77.60416666666667,
+      "ram_used_bytes": 7544111104,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746414592,
+      "ollama_private_bytes": 4207734784,
+      "ollama_cpu_percent": 49.662239361751546,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586913916,
+      "cpu_percent": 77.94871794871794,
+      "ram_used_bytes": 7535419392,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746414592,
+      "ollama_private_bytes": 4207734784,
+      "ollama_cpu_percent": 49.18265316019267,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586914931,
+      "cpu_percent": 81.53846153846153,
+      "ram_used_bytes": 7551324160,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3757613056,
+      "ollama_private_bytes": 4218957824,
+      "ollama_cpu_percent": 49.24057734773824,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586915947,
+      "cpu_percent": 83.07692307692308,
+      "ram_used_bytes": 7560642560,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3760775168,
+      "ollama_private_bytes": 4222124032,
+      "ollama_cpu_percent": 49.939724708678305,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586916966,
+      "cpu_percent": 79.48717948717949,
+      "ram_used_bytes": 7607570432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3760783360,
+      "ollama_private_bytes": 4222132224,
+      "ollama_cpu_percent": 50.3363058020626,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586917983,
+      "cpu_percent": 91.91919191919192,
+      "ram_used_bytes": 7523090432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746451456,
+      "ollama_private_bytes": 4207771648,
+      "ollama_cpu_percent": 35.966436452087336,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586918997,
+      "cpu_percent": 80.25641025641026,
+      "ram_used_bytes": 7537074176,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746439168,
+      "ollama_private_bytes": 4207759360,
+      "ollama_cpu_percent": 49.27290438642294,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586920019,
+      "cpu_percent": 67.43589743589743,
+      "ram_used_bytes": 7542599680,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746439168,
+      "ollama_private_bytes": 4207759360,
+      "ollama_cpu_percent": 49.68078581758905,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586921038,
+      "cpu_percent": 74.74226804123711,
+      "ram_used_bytes": 7559000064,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3746443264,
+      "ollama_private_bytes": 4207763456,
+      "ollama_cpu_percent": 50.09936278191085,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586922049,
+      "cpu_percent": 67.09183673469387,
+      "ram_used_bytes": 7575711744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3760189440,
+      "ollama_private_bytes": 4221538304,
+      "ollama_cpu_percent": 49.22359697801158,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586923057,
+      "cpu_percent": 74.67362924281984,
+      "ram_used_bytes": 7598206976,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3775844352,
+      "ollama_private_bytes": 4237242368,
+      "ollama_cpu_percent": 49.077375104424334,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586924065,
+      "cpu_percent": 68.2051282051282,
+      "ram_used_bytes": 7599112192,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233945088,
+      "ollama_cpu_percent": 50.36212631240246,
+      "app_working_set_bytes": 242708480
+    },
+    {
+      "ms": 1797586925077,
+      "cpu_percent": 73.1457800511509,
+      "ram_used_bytes": 7636959232,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233945088,
+      "ollama_cpu_percent": 49.553016921463175,
+      "app_working_set_bytes": 242814976
+    },
+    {
+      "ms": 1797586926081,
+      "cpu_percent": 68.1462140992167,
+      "ram_used_bytes": 7630020608,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233945088,
+      "ollama_cpu_percent": 49.685273602890554,
+      "app_working_set_bytes": 242814976
+    },
+    {
+      "ms": 1797586927093,
+      "cpu_percent": 68.12339331619538,
+      "ram_used_bytes": 7628603392,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233945088,
+      "ollama_cpu_percent": 49.90531613571036,
+      "app_working_set_bytes": 242860032
+    },
+    {
+      "ms": 1797586928109,
+      "cpu_percent": 70.91836734693878,
+      "ram_used_bytes": 7654612992,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3787018240,
+      "ollama_private_bytes": 4248440832,
+      "ollama_cpu_percent": 49.802138670183815,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586929125,
+      "cpu_percent": 71.2082262210797,
+      "ram_used_bytes": 7651028992,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3775811584,
+      "ollama_private_bytes": 4237197312,
+      "ollama_cpu_percent": 48.898028700191055,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586930154,
+      "cpu_percent": 73.91304347826087,
+      "ram_used_bytes": 7665819648,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772555264,
+      "ollama_private_bytes": 4233936896,
+      "ollama_cpu_percent": 49.73583279007429,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586931161,
+      "cpu_percent": 77.17948717948718,
+      "ram_used_bytes": 7746093056,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772555264,
+      "ollama_private_bytes": 4233936896,
+      "ollama_cpu_percent": 49.226063845329676,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586932188,
+      "cpu_percent": 87.17948717948718,
+      "ram_used_bytes": 7656992768,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772555264,
+      "ollama_private_bytes": 4233936896,
+      "ollama_cpu_percent": 37.94051065745244,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586933203,
+      "cpu_percent": 85.85858585858585,
+      "ram_used_bytes": 7669637120,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3786297344,
+      "ollama_private_bytes": 4247707648,
+      "ollama_cpu_percent": 48.77540564553979,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586934252,
+      "cpu_percent": 96.51741293532338,
+      "ram_used_bytes": 7641960448,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3786305536,
+      "ollama_private_bytes": 4247715840,
+      "ollama_cpu_percent": 44.982590375620326,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586935256,
+      "cpu_percent": 100,
+      "ram_used_bytes": 7639207936,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772559360,
+      "ollama_private_bytes": 4233940992,
+      "ollama_cpu_percent": 48.670118624860145,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586936265,
+      "cpu_percent": 94.1025641025641,
+      "ram_used_bytes": 7660343296,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772547072,
+      "ollama_private_bytes": 4233928704,
+      "ollama_cpu_percent": 50.08130477820865,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586937294,
+      "cpu_percent": 87.97953964194373,
+      "ram_used_bytes": 7653437440,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233932800,
+      "ollama_cpu_percent": 48.58621405045273,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586938305,
+      "cpu_percent": 97.94344473007712,
+      "ram_used_bytes": 7622262784,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3772551168,
+      "ollama_private_bytes": 4233932800,
+      "ollama_cpu_percent": 46.691996780838096,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586939331,
+      "cpu_percent": 97.47474747474747,
+      "ram_used_bytes": 7642144768,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3786772480,
+      "ollama_private_bytes": 4248182784,
+      "ollama_cpu_percent": 45.44167020695317,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586940345,
+      "cpu_percent": 73.84615384615384,
+      "ram_used_bytes": 7660339200,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3786776576,
+      "ollama_private_bytes": 4248186880,
+      "ollama_cpu_percent": 48.76806488220106,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586941363,
+      "cpu_percent": 70,
+      "ram_used_bytes": 7660777472,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3783303168,
+      "ollama_private_bytes": 4244705280,
+      "ollama_cpu_percent": 49.342677406774584,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586942374,
+      "cpu_percent": 67.6923076923077,
+      "ram_used_bytes": 7659278336,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3783311360,
+      "ollama_private_bytes": 4244713472,
+      "ollama_cpu_percent": 49.73320490807613,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586943385,
+      "cpu_percent": 67.44791666666667,
+      "ram_used_bytes": 7649439744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3783315456,
+      "ollama_private_bytes": 4244717568,
+      "ollama_cpu_percent": 48.92232300179632,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586944398,
+      "cpu_percent": 70,
+      "ram_used_bytes": 7674363904,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3800203264,
+      "ollama_private_bytes": 4261638144,
+      "ollama_cpu_percent": 49.57940389070442,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586945410,
+      "cpu_percent": 66.15384615384616,
+      "ram_used_bytes": 7667142656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3800195072,
+      "ollama_private_bytes": 4261629952,
+      "ollama_cpu_percent": 49.958866032876536,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586946426,
+      "cpu_percent": 69.3298969072165,
+      "ram_used_bytes": 7693578240,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3800195072,
+      "ollama_private_bytes": 4261629952,
+      "ollama_cpu_percent": 49.45604378807926,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586947438,
+      "cpu_percent": 66.83673469387755,
+      "ram_used_bytes": 7698284544,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3800195072,
+      "ollama_private_bytes": 4261629952,
+      "ollama_cpu_percent": 49.90796354104905,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586948442,
+      "cpu_percent": 67.36292428198433,
+      "ram_used_bytes": 7710605312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3814539264,
+      "ollama_private_bytes": 4276002816,
+      "ollama_cpu_percent": 49.815359370493624,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586949459,
+      "cpu_percent": 67.51918158567774,
+      "ram_used_bytes": 7716282368,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3814551552,
+      "ollama_private_bytes": 4276015104,
+      "ollama_cpu_percent": 49.964421642109954,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586950475,
+      "cpu_percent": 68.12339331619538,
+      "ram_used_bytes": 7739838464,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3827200000,
+      "ollama_private_bytes": 4288684032,
+      "ollama_cpu_percent": 48.98470936808837,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586951483,
+      "cpu_percent": 75.70332480818415,
+      "ram_used_bytes": 7750950912,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3815161856,
+      "ollama_private_bytes": 4276617216,
+      "ollama_cpu_percent": 49.326141480670884,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586952493,
+      "cpu_percent": 87.76041666666667,
+      "ram_used_bytes": 7741337600,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811876864,
+      "ollama_private_bytes": 4273328128,
+      "ollama_cpu_percent": 49.207361432811624,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586953506,
+      "cpu_percent": 90.51282051282051,
+      "ram_used_bytes": 7731359744,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811835904,
+      "ollama_private_bytes": 4273262592,
+      "ollama_cpu_percent": 48.83442046361204,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586954520,
+      "cpu_percent": 66.92307692307692,
+      "ram_used_bytes": 7729713152,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811835904,
+      "ollama_private_bytes": 4273262592,
+      "ollama_cpu_percent": 50.0832497646791,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586955524,
+      "cpu_percent": 67.1875,
+      "ram_used_bytes": 7730528256,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811835904,
+      "ollama_private_bytes": 4273262592,
+      "ollama_cpu_percent": 49.55169322297108,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586956538,
+      "cpu_percent": 67.17948717948718,
+      "ram_used_bytes": 7743799296,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826311168,
+      "ollama_private_bytes": 4287766528,
+      "ollama_cpu_percent": 49.056186504753306,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586957553,
+      "cpu_percent": 66.92307692307692,
+      "ram_used_bytes": 7773069312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3815129088,
+      "ollama_private_bytes": 4276555776,
+      "ollama_cpu_percent": 49.27657552241291,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586958564,
+      "cpu_percent": 67.94871794871794,
+      "ram_used_bytes": 7742181376,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811852288,
+      "ollama_private_bytes": 4273274880,
+      "ollama_cpu_percent": 50.16708514911315,
+      "app_working_set_bytes": 242847744
+    },
+    {
+      "ms": 1797586959576,
+      "cpu_percent": 76.41025641025641,
+      "ram_used_bytes": 7682863104,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811852288,
+      "ollama_private_bytes": 4273274880,
+      "ollama_cpu_percent": 41.7476129831587,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586960590,
+      "cpu_percent": 67.6923076923077,
+      "ram_used_bytes": 7680200704,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811852288,
+      "ollama_private_bytes": 4273274880,
+      "ollama_cpu_percent": 49.30919786163719,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586961596,
+      "cpu_percent": 69.53125,
+      "ram_used_bytes": 7683502080,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3825594368,
+      "ollama_private_bytes": 4287045632,
+      "ollama_cpu_percent": 48.98699741393311,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586962612,
+      "cpu_percent": 67.43589743589743,
+      "ram_used_bytes": 7689523200,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3825610752,
+      "ollama_private_bytes": 4287062016,
+      "ollama_cpu_percent": 49.96619640758025,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586963625,
+      "cpu_percent": 67.94871794871794,
+      "ram_used_bytes": 7678050304,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811868672,
+      "ollama_private_bytes": 4273291264,
+      "ollama_cpu_percent": 49.072811415506,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586964641,
+      "cpu_percent": 68.38046272493574,
+      "ram_used_bytes": 7677018112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811856384,
+      "ollama_private_bytes": 4273278976,
+      "ollama_cpu_percent": 49.479257934108446,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586965650,
+      "cpu_percent": 66.49350649350649,
+      "ram_used_bytes": 7671836672,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811856384,
+      "ollama_private_bytes": 4273278976,
+      "ollama_cpu_percent": 49.51089180206457,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586966672,
+      "cpu_percent": 74.61538461538461,
+      "ram_used_bytes": 7667937280,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3811856384,
+      "ollama_private_bytes": 4273278976,
+      "ollama_cpu_percent": 43.08094007633155,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586967690,
+      "cpu_percent": 70.12658227848101,
+      "ram_used_bytes": 7689633792,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826081792,
+      "ollama_private_bytes": 4287533056,
+      "ollama_cpu_percent": 46.60837260213572,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586968702,
+      "cpu_percent": 67.86632390745501,
+      "ram_used_bytes": 7698206720,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826098176,
+      "ollama_private_bytes": 4287549440,
+      "ollama_cpu_percent": 49.36570499311424,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586969715,
+      "cpu_percent": 68.39378238341969,
+      "ram_used_bytes": 7662952448,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822616576,
+      "ollama_private_bytes": 4284059648,
+      "ollama_cpu_percent": 49.107016214667226,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586970720,
+      "cpu_percent": 67.60925449871465,
+      "ram_used_bytes": 7658893312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822624768,
+      "ollama_private_bytes": 4284067840,
+      "ollama_cpu_percent": 49.24943283730876,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586971734,
+      "cpu_percent": 69.82097186700767,
+      "ram_used_bytes": 7673532416,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836297216,
+      "ollama_private_bytes": 4297768960,
+      "ollama_cpu_percent": 48.774987539068995,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586972736,
+      "cpu_percent": 66.75392670157068,
+      "ram_used_bytes": 7677784064,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836170240,
+      "ollama_private_bytes": 4297641984,
+      "ollama_cpu_percent": 49.88382555865599,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586973751,
+      "cpu_percent": 70.66326530612245,
+      "ram_used_bytes": 7688187904,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836186624,
+      "ollama_private_bytes": 4297658368,
+      "ollama_cpu_percent": 45.73383295644662,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586974768,
+      "cpu_percent": 67.3521850899743,
+      "ram_used_bytes": 7686471680,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838124032,
+      "ollama_private_bytes": 4299599872,
+      "ollama_cpu_percent": 46.30755793051816,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586975779,
+      "cpu_percent": 68.71794871794872,
+      "ram_used_bytes": 7680577536,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826212864,
+      "ollama_private_bytes": 4287664128,
+      "ollama_cpu_percent": 50.21205120870579,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586976784,
+      "cpu_percent": 68.05194805194805,
+      "ram_used_bytes": 7662657536,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822911488,
+      "ollama_private_bytes": 4284358656,
+      "ollama_cpu_percent": 49.187279512582464,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586977789,
+      "cpu_percent": 69.01041666666667,
+      "ram_used_bytes": 7670177792,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822911488,
+      "ollama_private_bytes": 4284358656,
+      "ollama_cpu_percent": 49.49530420893944,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586978798,
+      "cpu_percent": 71.02564102564102,
+      "ram_used_bytes": 7657594880,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822911488,
+      "ollama_private_bytes": 4284358656,
+      "ollama_cpu_percent": 49.835563504237406,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586979807,
+      "cpu_percent": 70.05208333333333,
+      "ram_used_bytes": 7663439872,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3834224640,
+      "ollama_private_bytes": 4295696384,
+      "ollama_cpu_percent": 49.28818244324562,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586980817,
+      "cpu_percent": 69.58762886597938,
+      "ram_used_bytes": 7688904704,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837374464,
+      "ollama_private_bytes": 4298850304,
+      "ollama_cpu_percent": 50.305291514860265,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586981834,
+      "cpu_percent": 67.09183673469387,
+      "ram_used_bytes": 7673270272,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822927872,
+      "ollama_private_bytes": 4284375040,
+      "ollama_cpu_percent": 49.940079280628034,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586982854,
+      "cpu_percent": 70.25641025641026,
+      "ram_used_bytes": 7695179776,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822915584,
+      "ollama_private_bytes": 4284362752,
+      "ollama_cpu_percent": 46.36460510676775,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586983864,
+      "cpu_percent": 74.87179487179488,
+      "ram_used_bytes": 7649873920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822911488,
+      "ollama_private_bytes": 4284358656,
+      "ollama_cpu_percent": 44.96456853664987,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586984881,
+      "cpu_percent": 67.09511568123393,
+      "ram_used_bytes": 7672676352,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822911488,
+      "ollama_private_bytes": 4284358656,
+      "ollama_cpu_percent": 49.89574522000563,
+      "app_working_set_bytes": 242831360
+    },
+    {
+      "ms": 1797586985889,
+      "cpu_percent": 93.24675324675324,
+      "ram_used_bytes": 7696658432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836665856,
+      "ollama_private_bytes": 4298141696,
+      "ollama_cpu_percent": 50.500432246407925,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586986892,
+      "cpu_percent": 94.87179487179488,
+      "ram_used_bytes": 7662018560,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826208768,
+      "ollama_private_bytes": 4287660032,
+      "ollama_cpu_percent": 49.193592940290216,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586987905,
+      "cpu_percent": 73.84615384615384,
+      "ram_used_bytes": 7639474176,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822923776,
+      "ollama_private_bytes": 4284370944,
+      "ollama_cpu_percent": 49.160939412075194,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586988908,
+      "cpu_percent": 72.0626631853786,
+      "ram_used_bytes": 7659204608,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822923776,
+      "ollama_private_bytes": 4284370944,
+      "ollama_cpu_percent": 49.581774461577496,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586989915,
+      "cpu_percent": 66.49350649350649,
+      "ram_used_bytes": 7656210432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822923776,
+      "ollama_private_bytes": 4284370944,
+      "ollama_cpu_percent": 49.60478872725243,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586990921,
+      "cpu_percent": 67.52577319587628,
+      "ram_used_bytes": 7657357312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833991168,
+      "ollama_private_bytes": 4295462912,
+      "ollama_cpu_percent": 50.49479303908917,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586991935,
+      "cpu_percent": 67.60204081632654,
+      "ram_used_bytes": 7664459776,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837132800,
+      "ollama_private_bytes": 4298608640,
+      "ollama_cpu_percent": 49.86415728677582,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586992940,
+      "cpu_percent": 67.01570680628272,
+      "ram_used_bytes": 7673638912,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833679872,
+      "ollama_private_bytes": 4295143424,
+      "ollama_cpu_percent": 48.49668935353232,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586993944,
+      "cpu_percent": 68.65284974093264,
+      "ram_used_bytes": 7669587968,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833667584,
+      "ollama_private_bytes": 4295131136,
+      "ollama_cpu_percent": 49.18469299126016,
+      "app_working_set_bytes": 242843648
+    },
+    {
+      "ms": 1797586994948,
+      "cpu_percent": 69.01041666666667,
+      "ram_used_bytes": 7653212160,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833688064,
+      "ollama_private_bytes": 4295151616,
+      "ollama_cpu_percent": 50.342675638515004,
+      "app_working_set_bytes": 242765824
+    },
+    {
+      "ms": 1797586995958,
+      "cpu_percent": 67.17948717948718,
+      "ram_used_bytes": 7652921344,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836207104,
+      "ollama_private_bytes": 4297654272,
+      "ollama_cpu_percent": 49.54340795231244,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797586996972,
+      "cpu_percent": 66.83804627249357,
+      "ram_used_bytes": 7651975168,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836194816,
+      "ollama_private_bytes": 4297641984,
+      "ollama_cpu_percent": 49.773126495184805,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797586997977,
+      "cpu_percent": 66.92708333333333,
+      "ram_used_bytes": 7661424640,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838144512,
+      "ollama_private_bytes": 4299595776,
+      "ollama_cpu_percent": 47.976933163561846,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797586998995,
+      "cpu_percent": 66.92307692307692,
+      "ram_used_bytes": 7644622848,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822981120,
+      "ollama_private_bytes": 4284403712,
+      "ollama_cpu_percent": 49.32567054696557,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797586999997,
+      "cpu_percent": 67.94871794871794,
+      "ram_used_bytes": 7644561408,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822968832,
+      "ollama_private_bytes": 4284391424,
+      "ollama_cpu_percent": 49.889216006935655,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587001011,
+      "cpu_percent": 66.9250645994832,
+      "ram_used_bytes": 7660724224,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822968832,
+      "ollama_private_bytes": 4284391424,
+      "ollama_cpu_percent": 49.578440429340766,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587002016,
+      "cpu_percent": 68.81443298969072,
+      "ram_used_bytes": 7642128384,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822968832,
+      "ollama_private_bytes": 4284391424,
+      "ollama_cpu_percent": 49.498032932621435,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587003032,
+      "cpu_percent": 67.09511568123393,
+      "ram_used_bytes": 7648346112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3834277888,
+      "ollama_private_bytes": 4295725056,
+      "ollama_cpu_percent": 49.9963128872999,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587004038,
+      "cpu_percent": 66.75324675324676,
+      "ram_used_bytes": 7649619968,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837423616,
+      "ollama_private_bytes": 4298874880,
+      "ollama_cpu_percent": 49.46287318189265,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587005048,
+      "cpu_percent": 69.84536082474227,
+      "ram_used_bytes": 7637680128,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822993408,
+      "ollama_private_bytes": 4284411904,
+      "ollama_cpu_percent": 49.72669015588531,
+      "app_working_set_bytes": 242577408
+    },
+    {
+      "ms": 1797587006062,
+      "cpu_percent": 67.51918158567774,
+      "ram_used_bytes": 7637901312,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822981120,
+      "ollama_private_bytes": 4284399616,
+      "ollama_cpu_percent": 49.55244600486248,
+      "app_working_set_bytes": 242565120
+    },
+    {
+      "ms": 1797587007074,
+      "cpu_percent": 67.60925449871465,
+      "ram_used_bytes": 7637266432,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822981120,
+      "ollama_private_bytes": 4284399616,
+      "ollama_cpu_percent": 49.683889778070345,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587008080,
+      "cpu_percent": 67.61658031088083,
+      "ram_used_bytes": 7637721088,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822981120,
+      "ollama_private_bytes": 4284399616,
+      "ollama_cpu_percent": 49.43993284435586,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587009088,
+      "cpu_percent": 67.62402088772846,
+      "ram_used_bytes": 7653462016,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836727296,
+      "ollama_private_bytes": 4298174464,
+      "ollama_cpu_percent": 49.384768586471004,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587010101,
+      "cpu_percent": 66.75191815856778,
+      "ram_used_bytes": 7651475456,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826266112,
+      "ollama_private_bytes": 4287688704,
+      "ollama_cpu_percent": 49.87633630325723,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587011114,
+      "cpu_percent": 66.83804627249357,
+      "ram_used_bytes": 7650111488,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822972928,
+      "ollama_private_bytes": 4284391424,
+      "ollama_cpu_percent": 49.82094373366716,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587012132,
+      "cpu_percent": 68.0306905370844,
+      "ram_used_bytes": 7650684928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822931968,
+      "ollama_private_bytes": 4284325888,
+      "ollama_cpu_percent": 50.1281020579024,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587013148,
+      "cpu_percent": 71.02564102564102,
+      "ram_used_bytes": 7606644736,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822927872,
+      "ollama_private_bytes": 4284321792,
+      "ollama_cpu_percent": 46.815813493634465,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587014157,
+      "cpu_percent": 75.38461538461539,
+      "ram_used_bytes": 7626182656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822927872,
+      "ollama_private_bytes": 4284321792,
+      "ollama_cpu_percent": 46.03363881153317,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587015174,
+      "cpu_percent": 67.60925449871465,
+      "ram_used_bytes": 7646887936,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837145088,
+      "ollama_private_bytes": 4298567680,
+      "ollama_cpu_percent": 49.48331582988038,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587016181,
+      "cpu_percent": 66.49350649350649,
+      "ram_used_bytes": 7661027328,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833782272,
+      "ollama_private_bytes": 4295196672,
+      "ollama_cpu_percent": 48.57418439603526,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587017189,
+      "cpu_percent": 67.60925449871465,
+      "ram_used_bytes": 7654993920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833655296,
+      "ollama_private_bytes": 4295069696,
+      "ollama_cpu_percent": 50.6812419464417,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587018200,
+      "cpu_percent": 66.75191815856778,
+      "ram_used_bytes": 7655161856,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833675776,
+      "ollama_private_bytes": 4295090176,
+      "ollama_cpu_percent": 49.948281180982534,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587019209,
+      "cpu_percent": 81.51041666666667,
+      "ram_used_bytes": 7684759552,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836301312,
+      "ollama_private_bytes": 4297719808,
+      "ollama_cpu_percent": 48.5733313940386,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587020226,
+      "cpu_percent": 96.15384615384616,
+      "ram_used_bytes": 7700938752,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836178432,
+      "ollama_private_bytes": 4297596928,
+      "ollama_cpu_percent": 49.91561343186534,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587021240,
+      "cpu_percent": 73.84615384615384,
+      "ram_used_bytes": 7691300864,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838259200,
+      "ollama_private_bytes": 4299673600,
+      "ollama_cpu_percent": 49.03808857249487,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587022250,
+      "cpu_percent": 67.43589743589743,
+      "ram_used_bytes": 7677317120,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838136320,
+      "ollama_private_bytes": 4299550720,
+      "ollama_cpu_percent": 49.477341158932916,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587023258,
+      "cpu_percent": 67.36292428198433,
+      "ram_used_bytes": 7670263808,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822956544,
+      "ollama_private_bytes": 4284342272,
+      "ollama_cpu_percent": 49.582180878176025,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587024276,
+      "cpu_percent": 67.60925449871465,
+      "ram_used_bytes": 7679238144,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822940160,
+      "ollama_private_bytes": 4284325888,
+      "ollama_cpu_percent": 50.00966586821756,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587025287,
+      "cpu_percent": 68.2051282051282,
+      "ram_used_bytes": 7685652480,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822940160,
+      "ollama_private_bytes": 4284325888,
+      "ollama_cpu_percent": 50.33150777909054,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587026300,
+      "cpu_percent": 70.076726342711,
+      "ram_used_bytes": 7620952064,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822944256,
+      "ollama_private_bytes": 4284329984,
+      "ollama_cpu_percent": 49.927067768376524,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587027317,
+      "cpu_percent": 70.33248081841433,
+      "ram_used_bytes": 7636799488,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837308928,
+      "ollama_private_bytes": 4298665984,
+      "ollama_cpu_percent": 50.172710442696626,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587028329,
+      "cpu_percent": 71.28205128205128,
+      "ram_used_bytes": 7637594112,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3826106368,
+      "ollama_private_bytes": 4287438848,
+      "ollama_cpu_percent": 49.98046454288379,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587029335,
+      "cpu_percent": 70.83333333333333,
+      "ram_used_bytes": 7624953856,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822809088,
+      "ollama_private_bytes": 4284137472,
+      "ollama_cpu_percent": 49.642731192154756,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587030342,
+      "cpu_percent": 69.48717948717949,
+      "ram_used_bytes": 7624110080,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822809088,
+      "ollama_private_bytes": 4284137472,
+      "ollama_cpu_percent": 50.44060442209684,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587031353,
+      "cpu_percent": 67.44791666666667,
+      "ram_used_bytes": 7631302656,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822809088,
+      "ollama_private_bytes": 4284137472,
+      "ollama_cpu_percent": 49.199116281248166,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587032364,
+      "cpu_percent": 72.56410256410257,
+      "ram_used_bytes": 7629643776,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833401344,
+      "ollama_private_bytes": 4294754304,
+      "ollama_cpu_percent": 47.47533123992851,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587033372,
+      "cpu_percent": 75.8974358974359,
+      "ram_used_bytes": 7631998976,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836538880,
+      "ollama_private_bytes": 4297895936,
+      "ollama_cpu_percent": 46.72174699098229,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587034381,
+      "cpu_percent": 69.27083333333333,
+      "ram_used_bytes": 7632801792,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822813184,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 48.9746203330707,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587035397,
+      "cpu_percent": 67.94871794871794,
+      "ram_used_bytes": 7623364608,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822796800,
+      "ollama_private_bytes": 4284125184,
+      "ollama_cpu_percent": 50.00781906871978,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587036411,
+      "cpu_percent": 68.2051282051282,
+      "ram_used_bytes": 7623221248,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822796800,
+      "ollama_private_bytes": 4284125184,
+      "ollama_cpu_percent": 49.285954941992216,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587037415,
+      "cpu_percent": 66.66666666666667,
+      "ram_used_bytes": 7625535488,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822796800,
+      "ollama_private_bytes": 4284125184,
+      "ollama_cpu_percent": 49.557336229348046,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587038428,
+      "cpu_percent": 67.43589743589743,
+      "ram_used_bytes": 7648362496,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837005824,
+      "ollama_private_bytes": 4298362880,
+      "ollama_cpu_percent": 49.891413242153384,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587039442,
+      "cpu_percent": 67.43589743589743,
+      "ram_used_bytes": 7645151232,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837042688,
+      "ollama_private_bytes": 4298399744,
+      "ollama_cpu_percent": 50.091391358216626,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587040447,
+      "cpu_percent": 71.80156657963447,
+      "ram_used_bytes": 7645790208,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833540608,
+      "ollama_private_bytes": 4294889472,
+      "ollama_cpu_percent": 48.70888538947582,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587041450,
+      "cpu_percent": 73.26478149100257,
+      "ram_used_bytes": 7628992512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3833548800,
+      "ollama_private_bytes": 4294897664,
+      "ollama_cpu_percent": 50.35021157138058,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587042456,
+      "cpu_percent": 66.83937823834196,
+      "ram_used_bytes": 7632576512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836182528,
+      "ollama_private_bytes": 4297531392,
+      "ollama_cpu_percent": 47.84866920736291,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587043469,
+      "cpu_percent": 68.2051282051282,
+      "ram_used_bytes": 7639670784,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836059648,
+      "ollama_private_bytes": 4297408512,
+      "ollama_cpu_percent": 49.906030956768916,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587044478,
+      "cpu_percent": 72.65625,
+      "ram_used_bytes": 7638351872,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838136320,
+      "ollama_private_bytes": 4299485184,
+      "ollama_cpu_percent": 48.526957794713645,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587045491,
+      "cpu_percent": 73.84615384615384,
+      "ram_used_bytes": 7635513344,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3838001152,
+      "ollama_private_bytes": 4299350016,
+      "ollama_cpu_percent": 49.944720976866144,
+      "app_working_set_bytes": 242544640
+    },
+    {
+      "ms": 1797587046508,
+      "cpu_percent": 78.71794871794872,
+      "ram_used_bytes": 7617191936,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822837760,
+      "ollama_private_bytes": 4284157952,
+      "ollama_cpu_percent": 48.84357721546252,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587047524,
+      "cpu_percent": 75.83547557840618,
+      "ram_used_bytes": 7612440576,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822821376,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 49.44930953226893,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587048528,
+      "cpu_percent": 67.26342710997443,
+      "ram_used_bytes": 7618969600,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822821376,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 50.07093822224684,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587049534,
+      "cpu_percent": 67.1018276762402,
+      "ram_used_bytes": 7620804608,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822821376,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 49.670091253891684,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587050544,
+      "cpu_percent": 77.43589743589743,
+      "ram_used_bytes": 7616233472,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3834126336,
+      "ollama_private_bytes": 4295471104,
+      "ollama_cpu_percent": 41.283309851385404,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587051548,
+      "cpu_percent": 67.88511749347259,
+      "ram_used_bytes": 7625596928,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3837267968,
+      "ollama_private_bytes": 4298616832,
+      "ollama_cpu_percent": 49.838552991440324,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587052553,
+      "cpu_percent": 66.58031088082902,
+      "ram_used_bytes": 7606988800,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822829568,
+      "ollama_private_bytes": 4284149760,
+      "ollama_cpu_percent": 48.900262589753716,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587053569,
+      "cpu_percent": 75.57840616966581,
+      "ram_used_bytes": 7592529920,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822821376,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 49.737624901534446,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587054578,
+      "cpu_percent": 69.30946291560102,
+      "ram_used_bytes": 7583162368,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822821376,
+      "ollama_private_bytes": 4284141568,
+      "ollama_cpu_percent": 50.35203415524874,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587055582,
+      "cpu_percent": 67.44791666666667,
+      "ram_used_bytes": 7586439168,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3822817280,
+      "ollama_private_bytes": 4284137472,
+      "ollama_cpu_percent": 49.55459602636636,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587056588,
+      "cpu_percent": 67.80104712041884,
+      "ram_used_bytes": 7609839616,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 3836567552,
+      "ollama_private_bytes": 4297916416,
+      "ollama_cpu_percent": 49.45547154043057,
+      "app_working_set_bytes": 242556928
+    },
+    {
+      "ms": 1797587057599,
+      "cpu_percent": 62.5,
+      "ram_used_bytes": 3860160512,
+      "ram_total_bytes": 12875202560,
+      "ollama_working_set_bytes": 53276672,
+      "ollama_private_bytes": 75051008,
+      "ollama_cpu_percent": 0.25754060768440323,
+      "app_working_set_bytes": 242556928
+    }
+  ]
+}

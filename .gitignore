@@ -1,0 +1,22 @@
+# Build output (downloads go to GitHub Releases, built by ./release.sh)
+build/
+.build/
+bin/
+obj/
+dist/
+release/
+
+# Local tool state: holds absolute paths of this machine
+docs/.pdca-status.json
+docs/.pdca-snapshots/
+docs/.bkit-memory.json
+.claude/
+
+# OS and editor files
+.DS_Store
+.swiftpm/
+.vs/
+.vscode/
+.idea/
+*.user
+__pycache__/
