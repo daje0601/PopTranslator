@@ -37,7 +37,7 @@
 | 앱 크기 · 메모리 | 0.8 MB · 35 MB | 150\~163 MB(.NET 포함 단일 파일, zip 57\~62 MB) · 19 MB (번역 후 62 MB) |
 | 소스 | [`PopTranslator/`](PopTranslator/) (Swift) | [`PopTranslator.Windows/`](PopTranslator.Windows/) (C# / WPF) |
 
-**목차:** [설치](#1-설치) · [사용 방법](#2-사용-방법) · [번역 속도](#3-번역-속도-추론-시간) · [발열과 리소스](#4-발열-전력-리소스) · [모델 고르기](#5-어떤-모델을-쓸까) · [문제 해결](#6-문제-해결) · [개발](#7-개발) · [알려진 한계](#알려진-한계) · [라이선스](#라이선스)
+**목차:** [설치](#1-설치) · [사용 방법](#2-사용-방법) · [번역 속도](#3-번역-속도-추론-시간) · [발열과 리소스](#4-발열-전력-리소스) · [모델 고르기](#5-어떤-모델을-쓸까) · [문제 해결](#6-문제-해결) · [개발](#7-개발) · [만든 계기](#만든-계기) · [알려진 한계](#알려진-한계) · [라이선스](#라이선스)
 
 ## 1. 설치
 
@@ -317,6 +317,16 @@ Mac의 [UTM](https://mac.getutm.app)에서 해 본다면:
 | `release.sh` | 배포 파일(Mac zip, Windows zip 2개, `SHA256SUMS.txt`)을 `release/`에 만들어요 |
 | `experiments/` | 처음 조사할 때 쓴 실험 스크립트, 벤치마크 결과 |
 | `docs/` | 조사 노트, 계획서, README 이미지(`docs/images/`) |
+
+## 만든 계기
+
+복사 키를 두 번 눌러 번역 창을 여는 방식은 오래전부터 있었어요.
+사전 프로그램 ABBYY Lingvo는 2002년에 나온 Lingvo 8부터 **Ctrl+C+C**로 번역 창을 띄웠고([도움말](https://documentation.help/ABBYY-Lingvo8/G_trans_dif_applic.htm)),
+지금도 두 번 복사하면 번역해 주는 Mac 앱 [Ditto](https://www.gingerbeardman.com/apps/ditto/) 같은 앱이 있어요.
+
+이 편한 방식을 **내 컴퓨터 안에서, 무료로** 써 보고 싶었어요.
+그래서 Ollama의 로컬 AI 모델과 Mac 내장 번역 기능으로 직접 만들어 보면 어떨까 싶어 시작한 프로젝트예요.
+처음 조사한 기록은 [docs/00-research](docs/00-research/local-translator-research.md)에 있어요.
 
 ## 알려진 한계
 
