@@ -11,7 +11,7 @@
 | 구성 요소 | 후보 | 비용 | 오프라인 | 비고 |
 |---|---|---|---|---|
 | 엔진 A | **macOS 내장 Translation 프레임워크** | 무료 | O | 설치·다운로드 거의 없음. UI 없이 코드로 호출 가능(실측 확인) |
-| 엔진 B | **TranslateGemma (Google, 번역 전용 오픈 모델)** + Ollama | 무료 | O | 기술 용어·자연스러움이 A보다 나음. 3.3GB(4B)~8GB(12B) |
+| 엔진 B | **TranslateGemma (Google, 번역 전용 오픈 모델)** + Ollama | 무료 | O | 기술 용어·자연스러움이 A보다 나음. 3.3GB(4B)\~8GB(12B) |
 | 엔진 C | **LiteRT-LM + Gemma 4 E2B** (범용 모델) | 무료 | O | 번역 전용 모델은 없지만, 실측에서 관용구·말투를 가장 잘 살림. 2.3GB |
 | UI 1 | **Raycast 확장 (직접 제작)** | 무료 | - | 단축키 → 선택 텍스트 번역. 가장 빨리 만들 수 있음 |
 | UI 2 | 네이티브 SwiftUI 메뉴바 앱 | 무료 | - | ⌘C 두 번으로 팝업. 손이 더 감 |
@@ -27,7 +27,7 @@
 - 개발용 API: `Translation` 프레임워크 (macOS 15+). **macOS 26부터 `TranslationSession(installedSource:target:)`로 UI 없이 직접 세션을 만들 수 있다** — 로컬 SDK의 `Translation.swiftinterface`에서 `@available(macOS 26.0)` 확인.
   - 언어팩이 설치돼 있어야 함 (`LanguageAvailability().status(from:to:)` == `.installed`). 설정 → 일반 → 언어 및 지역 → 번역 언어.
   - macOS 26.4+에서는 `preferredStrategy` 옵션 추가.
-- 실측: 문장당 약 1~2초 (매번 프로세스를 새로 띄운 시간 포함. 상주 앱이면 더 빠를 것).
+- 실측: 문장당 약 1\~2초 (매번 프로세스를 새로 띄운 시간 포함. 상주 앱이면 더 빠를 것).
 - 품질: 일상 문장은 자연스러움. 관용구("boil the ocean" → "바다를 끓이고")와 기술 용어("embeddings" → "인포메이션")에서 약함.
 
 ### 2-2. Raycast
@@ -58,7 +58,7 @@
 - Google 발표: 12B가 Gemma 3 27B 기본 모델보다 번역 벤치마크(WMT24++)에서 우수. 4B는 모바일, 12B는 노트북용 권장.
 - **Ollama 공식 라이브러리에 있음**: `ollama pull translategemma:4b` / `:12b` / `:27b`. MLX·GGUF 변환본도 Hugging Face에 있음.
 - 정해진 프롬프트 형식이 있음 (`experiments/llm_translate.py`의 `build_prompt` 참고 — 본문 앞 빈 줄 2개 주의).
-- 실측: 4B, 문장당 약 0.5~1초 (모델 로드 후).
+- 실측: 4B, 문장당 약 0.5\~1초 (모델 로드 후).
 
 ## 3. 아키텍처 스케치
 
@@ -86,7 +86,7 @@
 | 이번 분기에는 신규 기능 출시보다 기존 사용자의 이탈을 줄이는 데 집중하기로 했습니다. | This quarter, we decided to focus on reducing the **departure** of existing users rather than releasing new features. | This quarter, we have decided to prioritize reducing customer **churn** rather than launching new features. |
 | 회의 끝나고 잠깐 얘기 좀 할 수 있을까요? 급한 건 아니에요. | Can we talk for a while after the meeting? It's not urgent. | Could I have a few minutes to chat after the meeting? It's not urgent. |
 | 이 함수는 입력값이 비어 있으면 예외를 던지지 않고 빈 배열을 반환합니다. | This function returns an empty array without throwing an exception if the input value is empty. | This function does not throw an exception if the input value is empty; instead, it returns an empty array. |
-| 문장당 시간 | 1.1~2.3초 (프로세스 시작 포함) | 0.5~1.0초 (모델 로드 후) |
+| 문장당 시간 | 1.1\~2.3초 (프로세스 시작 포함) | 0.5\~1.0초 (모델 로드 후) |
 
 **LiteRT-LM + Gemma 4 E2B (GPU)** — 같은 문장:
 
@@ -98,7 +98,7 @@
 | 이탈을 줄이는 데 집중 | This quarter, we've decided to focus on reducing user churn rather than launching new features. |
 | 잠깐 얘기 좀 | Could we talk for a moment after the meeting? It's not urgent. |
 | 빈 배열을 반환 | This function returns an empty array instead of throwing an exception if the input value is empty. |
-| 문장당 시간 | 0.9~1.2초 (GPU) / 1.6~2.3초 (CPU) |
+| 문장당 시간 | 0.9\~1.2초 (GPU) / 1.6\~2.3초 (CPU) |
 
 **관찰** (6문장뿐이라 참고용):
 - Apple: 가장 손쉽지만 관용구를 직역하고 전문 용어를 틀림.
